@@ -1,0 +1,2056 @@
+{
+  "clusters": [
+    {
+      "cluster": "Mainstream / Chart Pop Divas",
+      "genreRoast": "Your \"personality\" is just whatever's currently #1 on the Billboard Hot 100, and your \"rare deep cuts\" are the songs that only went triple platinum.",
+      "archetype": {
+        "name": "The Main Character of a Movie Nobody Else Is Watching",
+        "emoji": "🎧",
+        "verdict": "You think having mainstream taste is a personality, and you confuse 'songs everyone likes' with 'songs you discovered.'"
+      },
+      "artists": [
+        {
+          "name": "Taylor Swift",
+          "jabs": [
+            "You don't have a favorite song, you have a favorite 'era,' and you'll explain all of them to a stranger at brunch unprompted.",
+            "Your 'healing journey' is just a Spotify playlist and your ex still lives in your head rent-free with surround sound.",
+            "You bought the same album four times for the vinyl variants and call it 'supporting the arts.'"
+          ]
+        },
+        {
+          "name": "Ariana Grande",
+          "jabs": [
+            "You haven't pronounced a consonant clearly since 2014 and you think that's a flex.",
+            "Every note she whistles, you act like you could hit too, in the shower, alone, where there are no witnesses.",
+            "Your entire aesthetic is a ponytail, oversized hoodie, and the unshakable belief that you're effortlessly mysterious."
+          ]
+        },
+        {
+          "name": "Dua Lipa",
+          "jabs": [
+            "You called a song 'underrated' that played in every gym, grocery store, and gas station in the Western Hemisphere.",
+            "Your 'dance workout' is standing very still at a concert filming the whole thing in portrait mode.",
+            "You think liking disco-pop in 2026 makes you retro and not just early to a trend that already left."
+          ]
+        },
+        {
+          "name": "Olivia Rodrigo",
+          "jabs": [
+            "You're 28 and still soundtracking a breakup that happened in your junior year of high school.",
+            "You scream-cry to these songs in the car, then post a selfie captioned 'unbothered.'",
+            "Your emotional range goes from 'driving past his house' to 'driving past his house again.'"
+          ]
+        },
+        {
+          "name": "Sabrina Carpenter",
+          "jabs": [
+            "Your whole flirting strategy is one winking song lyric you've been waiting two weeks to deploy.",
+            "You discovered her this year and now you're 'a real one' who's been here 'since the beginning.'",
+            "You think a cheeky double entendre is the height of wit and reblog it like it's poetry."
+          ]
+        },
+        {
+          "name": "Billie Eilish",
+          "jabs": [
+            "You whisper-sing in public to convince everyone you have depth, and your depth maxes out at one foot of water.",
+            "You've been 'tired and misunderstood' since you got a phone, and a full night's sleep would dismantle your entire identity.",
+            "You mistake 'mumbling sadly over a beat' for emotional intelligence."
+          ]
+        },
+        {
+          "name": "Harry Styles",
+          "jabs": [
+            "You'll defend a pearl necklace and a feather boa to the death but couldn't name a song of his that isn't 'Watermelon Sugar.'",
+            "You called him 'a generational talent' for repackaging soft rock your dad already owned on cassette.",
+            "Your personality is 'treat people with kindness' on a tote bag and absolutely nothing underneath it."
+          ]
+        },
+        {
+          "name": "Miley Cyrus",
+          "jabs": [
+            "You cycle through identities as fast as she does and call it 'growth' instead of indecision.",
+            "You belt 'Flowers' at karaoke like it's a survival anthem for a relationship you weren't even in.",
+            "You've claimed to 'love every era' of an artist who has had a legally distinct personality every two years."
+          ]
+        },
+        {
+          "name": "Katy Perry",
+          "jabs": [
+            "Your music taste peaked at a middle school dance and has been coasting on nostalgia ever since.",
+            "You still think 'Firework' is empowering and not the audio equivalent of a motivational poster.",
+            "You defend her recent comeback the way people defend a friend's bad new haircut."
+          ]
+        },
+        {
+          "name": "Selena Gomez",
+          "jabs": [
+            "You confuse 'breathy and soft' with 'singing' and have been getting away with it for years.",
+            "Your relationship status updates more often than her discography does.",
+            "You stan the brand, the makeup line, the cooking show, and somewhere in there a couple of songs too."
+          ]
+        },
+        {
+          "name": "Lady Gaga",
+          "jabs": [
+            "You discovered her in 2024 and act like you fought in the trenches of the meat-dress wars.",
+            "You call yourself a 'little monster' at age 30 with a 401k and a mortgage.",
+            "Your edgiest take is that 'she's a real artist,' which you say about the most marketed pop star alive."
+          ]
+        },
+        {
+          "name": "Doja Cat",
+          "jabs": [
+            "You can't tell if she's a genius or trolling, and neither can she, which is the whole brand.",
+            "You learned the rap verse word for word to perform at a party nobody asked you to perform at.",
+            "Your loyalty survives every chaotic Twitter meltdown because the songs are catchy and your standards are negotiable."
+          ]
+        },
+        {
+          "name": "Beyoncé",
+          "jabs": [
+            "You call yourself 'in the Beyhive' but your library is just the four singles that hit TikTok.",
+            "You treat liking the most universally acclaimed artist on Earth as a bold, contrarian stance.",
+            "You'll lecture someone for an hour about her 'visual albums' that you watched once, distracted, on a laptop."
+          ]
+        },
+        {
+          "name": "Charli XCX",
+          "jabs": [
+            "You adopted an entire 'brat' personality from an album cover and dropped it the second the trend cooled.",
+            "You call her 'so underground' while she's headlining festivals and soundtracking ad campaigns.",
+            "Your idea of being avant-garde is liking the pop star that other pop fans are allowed to like."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster": "Mainstream hip-hop / rap",
+      "genreRoast": "Your \"eclectic taste\" is the exact same Discover Weekly as 40 million other people who also think quoting a hook counts as a personality.",
+      "archetype": {
+        "name": "The Aux-Cord Hostage Taker",
+        "emoji": "🎧",
+        "verdict": "Believes owning the aux is a leadership skill and that nodding intensely with one earbud out makes you a music critic."
+      },
+      "artists": [
+        {
+          "name": "Drake",
+          "jabs": [
+            "Your entire emotional range is 'text her back' and 'don't text her back,' and you've been workshopping both for a decade.",
+            "You call it 'in my feelings' but it's just the same five sad sentences set to a dancehall beat you found on vacation.",
+            "Top artist is the human equivalent of a heated car seat: comfortable, expensive, and slightly embarrassing to admit you love."
+          ]
+        },
+        {
+          "name": "Kendrick Lamar",
+          "jabs": [
+            "You bring up the 'lyrical genius' the way other people bring up CrossFit, and yet you've never once finished a full album sober.",
+            "You weaponized one diss track into a whole identity and now you fact-check rap beefs like they're peer-reviewed journals.",
+            "You think listening to Kendrick is a substitute for therapy, a degree, and a gym membership all at once."
+          ]
+        },
+        {
+          "name": "Travis Scott",
+          "jabs": [
+            "Your top artist makes ad-libs, not songs, and you've convinced yourself the autotune fog is 'atmosphere.'",
+            "You don't have a favorite track, you have a favorite moment to scream 'IT'S LIT' at a function nobody invited you to.",
+            "Every playlist sounds like a haunted Burger King, and somehow you call that a vibe."
+          ]
+        },
+        {
+          "name": "Kanye West",
+          "jabs": [
+            "You separate the art from the artist so often it's basically your full-time cardio.",
+            "You preface every recommendation with 'okay but the OLD stuff' like a man defending an ex who keeps making headlines.",
+            "Your top artist hasn't dropped a coherent album in years and you still treat every leak like a religious text."
+          ]
+        },
+        {
+          "name": "J. Cole",
+          "jabs": [
+            "Your top artist is the participation trophy of rap and you defend him like he personally paid your tuition.",
+            "You think 'no features' is a flex, the same way ordering plain oatmeal is a personality.",
+            "You call him 'underrated' to a room of 50 people who all also call him 'underrated.'"
+          ]
+        },
+        {
+          "name": "Nicki Minaj",
+          "jabs": [
+            "Your stan loyalty has cost you three friendships and one job, and you'd do it again tomorrow.",
+            "You can recite the Monster verse flawlessly but couldn't tell me one full song from the last three years.",
+            "Your top artist's discography is mostly Twitter threads now, and you treat the replies like new singles."
+          ]
+        },
+        {
+          "name": "Lil Wayne",
+          "jabs": [
+            "You're still riding a mixtape run that ended when iPods had click wheels.",
+            "Your top artist mumbled one metaphor in 2008 and you've called him 'the greatest' uninterrupted ever since.",
+            "You call it 'the GOAT' but you skip everything after Carter III like it's a haunted house."
+          ]
+        },
+        {
+          "name": "Future",
+          "jabs": [
+            "Your entire personality is being unwell to a beautiful melody, and you call that 'real.'",
+            "Every song is the same toxic confession and you treat it like a self-care routine.",
+            "You don't process emotions, you just let Future autotune them for you while you stare at the ceiling."
+          ]
+        },
+        {
+          "name": "21 Savage",
+          "jabs": [
+            "You adopted a whole menacing monotone for a guy whose Twitter is just personal finance tips.",
+            "Your top artist whispers threats over a beat and you nod like he's reading you a bedtime story.",
+            "You think the deadpan delivery is 'cold' but it's mostly just one note held for an entire career."
+          ]
+        },
+        {
+          "name": "Cardi B",
+          "jabs": [
+            "You've built an entire confidence aesthetic around an artist who drops one song every fiscal quarter.",
+            "Your top artist's Instagram lives are longer than her discography and you've watched all of them.",
+            "You quote 'Bodak Yellow' in 2026 like the world stopped releasing music after it."
+          ]
+        },
+        {
+          "name": "Megan Thee Stallion",
+          "jabs": [
+            "Your whole empowerment phase has the runtime of two singles and a workout playlist.",
+            "You learned exactly one verse for the function and have been coasting on it for three years.",
+            "Your top artist is 80% catchphrase and you've made all of them your bio at some point."
+          ]
+        },
+        {
+          "name": "Lil Baby",
+          "jabs": [
+            "Your top artist released forty songs that are legally the same song and you have opinions on the rankings.",
+            "You call it 'street poetry' but it's the same triplet flow on loop until your AirPods die.",
+            "Every track blends into the next and you call that 'consistency' instead of asking for help."
+          ]
+        },
+        {
+          "name": "DaBaby",
+          "jabs": [
+            "You're defending a one-flow career like it's a vintage wine instead of the same sip forty times.",
+            "Your top artist found a single cadence in 2019 and has refused to evolve out of spite.",
+            "You still hum 'Suge' like it wasn't the only outfit in the closet."
+          ]
+        },
+        {
+          "name": "A$AP Rocky",
+          "jabs": [
+            "You only love your top artist now because of who he's dating, and we all noticed.",
+            "Your 'fashion icon' has dropped two songs and four runway looks since you started calling him an artist.",
+            "You call the four-year album gap 'curating a vision,' the rest of us call it ghosting the fans."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster": "Underground / lyrical hip-hop",
+      "genreRoast": "You don't listen to music, you \"study the bars\" — a hobby that has somehow never once gotten you a girlfriend, a job, or a single friend who isn't also explaining a Genius annotation at a party nobody invited you to.",
+      "archetype": {
+        "name": "The Genius-Annotation Sommelier",
+        "emoji": "🤓",
+        "verdict": "You can't enjoy a song until you've confirmed it has a triple entendre, and you'd rather be respected than happy."
+      },
+      "artists": [
+        {
+          "name": "MF DOOM",
+          "jabs": [
+            "You bring up the metal mask in every conversation like it's a personality, and you'll absolutely tell strangers 'remember ALL CAPS when you spell the man name.'",
+            "You've never once danced to a song in your life, but you've paused one to point out an internal rhyme to someone trying to leave.",
+            "Your whole identity is being the only person who 'really gets' an album that sold a million copies and is on every Best Rap list ever made."
+          ]
+        },
+        {
+          "name": "Tyler, the Creator",
+          "jabs": [
+            "You discovered him at 'Yonkers,' abandoned ship at 'Flower Boy,' and now you 'preferred the old stuff' like a man mourning a restaurant that just got a Michelin star.",
+            "You think owning a vintage car bumper sticker aesthetic and one pastel cardigan makes you a creative director.",
+            "Your entire color palette, haircut, and golf-cart energy were focus-grouped by one guy, and that guy already moved on without you."
+          ]
+        },
+        {
+          "name": "Earl Sweatshirt",
+          "jabs": [
+            "Your music taste is just clinical depression with really good word choice.",
+            "You call 38-second songs with no hook 'a complete artistic statement' because admitting you have a short attention span feels less cool.",
+            "You haven't smiled since 'Doris,' and you'd argue that the mumbling is the point if anyone could understand you asking."
+          ]
+        },
+        {
+          "name": "JID",
+          "jabs": [
+            "You bring up his syllable-per-second count like a sports stat because the rapping is fast enough that you don't have to feel anything.",
+            "You've spent three years telling everyone he's 'so underrated' while he tours arenas and you sit in your room being his unpaid PR.",
+            "Your favorite thing about a song is that it's technically difficult, which is also what your sixth-grade piano teacher said about you."
+          ]
+        },
+        {
+          "name": "Denzel Curry",
+          "jabs": [
+            "You use him as proof you 'like the aggressive stuff too,' as if one moshpit you watched on YouTube makes you dangerous.",
+            "You screamed 'RICKY' in your car alone and felt like a different breed of man for exactly four minutes.",
+            "Your range is 'sad backpack rapper' to 'sad backpack rapper who is also yelling,' and you call that being versatile."
+          ]
+        },
+        {
+          "name": "Mac Miller",
+          "jabs": [
+            "Every playlist you make is a 47-minute group-text apology to a girl who already blocked you.",
+            "You use 'Swimming' as a personality test and you fail people who skip 'Self Care' faster than they can blink.",
+            "You've cried to 'Good News' in a parking lot and genuinely consider that a meaningful relationship."
+          ]
+        },
+        {
+          "name": "A$AP Rocky",
+          "jabs": [
+            "You don't even like the music, you like the idea of being a person who is fashionable, and you are neither.",
+            "Your top artist is essentially a mood board, and your whole personality is 'I have good taste' said by someone with a vape and a thrifted scarf.",
+            "You've called yourself 'the pretty one' of your friend group based entirely on streaming one man's discography."
+          ]
+        },
+        {
+          "name": "Joey Bada$$",
+          "jabs": [
+            "You weren't alive for the '90s but you'll insist that's when 'real hip-hop' died, in a tweet, in 2026.",
+            "You think a Timberland and a boom-bap loop is a complete heritage, and you say 'they don't make it like this anymore' about a guy who is younger than you.",
+            "Your idea of an edgy political opinion is a bar you heard once and now repeat as your own at the dinner table."
+          ]
+        },
+        {
+          "name": "Danny Brown",
+          "jabs": [
+            "You play him to seem unhinged, but you reorganize your spice rack by alphabet and ask the barista for oat milk in a whisper.",
+            "You love the chaos right up until someone else in the room hears it, then you mumble 'it's an acquired taste.'",
+            "His laugh is more interesting than your entire week, and you know it, which is why you keep pressing play."
+          ]
+        },
+        {
+          "name": "Aesop Rock",
+          "jabs": [
+            "You have the largest documented vocabulary in rap on repeat and still can't articulate why you're single.",
+            "You don't have favorite songs, you have favorite Scrabble scores, and you'd rather be confused than bored.",
+            "You call needing a dictionary to enjoy music 'rewarding,' which is exactly what your professors said about you to be polite."
+          ]
+        },
+        {
+          "name": "Kendrick Lamar",
+          "jabs": [
+            "You treat each album like assigned reading and you WILL bring a thesis to the cookout.",
+            "You called yourself a 'real fan' the week 'Not Like Us' hit 100 million streams, you absolute frontrunner.",
+            "You can recite the entire 'mortal man' outro but cannot remember a single birthday of anyone who loves you."
+          ]
+        },
+        {
+          "name": "Vince Staples",
+          "jabs": [
+            "You like him because he's funny in interviews, which means your top artist is basically a podcast guest with beats.",
+            "You think being deadpan and detached is a whole vibe, and that's exactly why nobody can tell when you need help.",
+            "You quote his deadpan one-liners as your own and have never once been the funniest person in any room."
+          ]
+        },
+        {
+          "name": "Isaiah Rashad",
+          "jabs": [
+            "Your entire taste is 'guy who almost dropped an album,' and you've turned waiting into a personality.",
+            "You're so deep in the TDE basement you think being two tiers below the famous one is a flex.",
+            "You play him to seem laid-back, but you've checked his release date rumors more times than your own bank account."
+          ]
+        },
+        {
+          "name": "Saba",
+          "jabs": [
+            "You weaponize 'have you heard Saba' the way other people weaponize a vegan diet at brunch.",
+            "Loving a Chicago lyricist nobody you know has heard of is the closest you've come to having a secret.",
+            "You call him 'slept on' so often it's basically your sleep schedule, which is also a mess."
+          ]
+        },
+        {
+          "name": "Freddie Gibbs",
+          "jabs": [
+            "You're a soft-handed man who has never seen a kilo of anything, nodding gravely to crime raps from your ergonomic desk chair.",
+            "You think pairing gangster bars with jazzy beats means you have 'refined taste in danger,' you menace to absolutely no one.",
+            "You quote the toughest line on the album and then ask if the group chat can pick a quieter restaurant."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster": "Indie / alt / bedroom",
+      "genreRoast": "An entire genre engineered to make sitting alone in a thrifted cardigan feel like a personality, scored by people who all use the same three reverb pedals.",
+      "archetype": {
+        "name": "The Sad Cardigan Aesthete",
+        "emoji": "🧣",
+        "verdict": "You don't have feelings, you have a curated grid of them, lit by one string of fairy lights and a half-dead Polaroid."
+      },
+      "artists": [
+        {
+          "name": "Phoebe Bridgers",
+          "jabs": [
+            "Your entire personality is screaming into a microphone while wearing a skeleton onesie and calling it healing.",
+            "You've never once been to therapy, but you've cried to 'Funeral' in a parked car, so you consider that covered.",
+            "You describe yourself as 'a little broken' the way other people describe themselves as 'a little Capricorn.'"
+          ]
+        },
+        {
+          "name": "The 1975",
+          "jabs": [
+            "You think Matty Healy monologuing about the internet for nine minutes is the same as having read a book.",
+            "You've genuinely defended a saxophone solo to another adult.",
+            "Your idea of irony is liking a stadium band while insisting you're 'not really into mainstream stuff.'"
+          ]
+        },
+        {
+          "name": "Mac DeMarco",
+          "jabs": [
+            "Your gear, your cigarettes, and your floor mattress are all equally damp, and you call it 'a vibe.'",
+            "You have never finished a single creative project, but you have a very specific opinion on the right kind of jangly chorus pedal.",
+            "You confuse 'unwashed' with 'unbothered' and hope nobody gets close enough to tell."
+          ]
+        },
+        {
+          "name": "Tame Impala",
+          "jabs": [
+            "You think putting flanger on a feeling counts as emotional growth.",
+            "You've explained 'Let It Happen' to someone at 2am like you discovered it personally.",
+            "Your spiritual awakening was one edible and a pair of borrowed headphones."
+          ]
+        },
+        {
+          "name": "Clairo",
+          "jabs": [
+            "Your whole brand is whispering over a single guitar like the microphone owes you money.",
+            "You called a song 'so raw and intimate' because it was recorded slightly too quietly.",
+            "You romanticize being bored in your bedroom and somehow turned that into your top artist of the year."
+          ]
+        },
+        {
+          "name": "Beach House",
+          "jabs": [
+            "You don't listen to music, you listen to fog with a tempo.",
+            "Every one of these songs sounds identical and you call that 'a cohesive world,' not a rut.",
+            "You've used the word 'dreamy' so many times your friends have started backing away slowly."
+          ]
+        },
+        {
+          "name": "Mitski",
+          "jabs": [
+            "You've weaponized 'Nobody' as a personality and a cry for help simultaneously.",
+            "You think being devastated in a tasteful, literary way makes you deep instead of just unwell.",
+            "You quote her lyrics like scripture, then refuse to text anyone back for eleven days."
+          ]
+        },
+        {
+          "name": "Alex G",
+          "jabs": [
+            "You hear an intentionally out-of-tune, pitched-down vocal and call it 'genius,' not a Tuesday in someone's basement.",
+            "Your whole identity is liking the artist before the algorithm did, and you will remind everyone.",
+            "You think 'lo-fi' is a moral stance rather than a recording mistake you decided to keep."
+          ]
+        },
+        {
+          "name": "Cigarettes After Sex",
+          "jabs": [
+            "Every song is the same breathy black-and-white whisper, and you've somehow made that your entire love life.",
+            "You've set a deeply sad mood for a date that was already going badly.",
+            "You can't tell their tracks apart and you've decided that's the point, not a problem."
+          ]
+        },
+        {
+          "name": "boygenius",
+          "jabs": [
+            "You bought the friendship-bracelet merch and now you think you have three best friends.",
+            "Your idea of a support system is three sad women harmonizing about it on your behalf.",
+            "You call it 'supergroup' energy but really you just like crying in stereo."
+          ]
+        },
+        {
+          "name": "Sufjan Stevens",
+          "jabs": [
+            "You've used a fifteen-minute banjo elegy as a substitute for processing actual grief.",
+            "You think geographic concept albums make you well-read instead of just patient.",
+            "You've made at least one person sit silently through 'Carrie & Lowell' and called it 'sharing something.'"
+          ]
+        },
+        {
+          "name": "Japanese Breakfast",
+          "jabs": [
+            "You read the memoir, bought the vinyl, and still won't open up to a single human being.",
+            "You think shimmering synths over quiet devastation is a substitute for a coping mechanism.",
+            "Your aesthetic is 'soft girl who's secretly going through it,' which is just every artist in this list."
+          ]
+        },
+        {
+          "name": "The Smiths",
+          "jabs": [
+            "You're the reason every party playlist eventually grinds to a mopey, jangly halt.",
+            "You've defended the music while carefully not defending anything else, and you do this a lot.",
+            "Your idea of profound is a man complaining beautifully over guitar that sounds like it's smiling."
+          ]
+        },
+        {
+          "name": "Lana Del Rey",
+          "jabs": [
+            "You've romanticized a doomed situationship using a song about Coca-Cola and freeways.",
+            "Your whole vibe is vintage sunglasses and unresolved trauma you call 'cinematic.'",
+            "You think melancholy in a flower crown is the same as having a worldview."
+          ]
+        },
+        {
+          "name": "Frank Ocean",
+          "jabs": [
+            "You've spent more years waiting for the next album than you have in any relationship.",
+            "You call 'Blonde' a 'grower' to justify the fact that nothing happens for forty minutes.",
+            "Your patience for him is the most committed thing about your entire personality."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster": "Classic rock / dad rock",
+      "genreRoast": "Your entire personality is a 1971 vinyl reissue, a leather jacket that's never seen a motorcycle, and the unshakable belief that music peaked before you were born.",
+      "archetype": {
+        "name": "The Garage Sage in a Vintage Tee",
+        "emoji": "🎸",
+        "verdict": "Owns a guitar he can't play, a turntable he barely uses, and 47 strong opinions about how they don't make 'em like they used to."
+      },
+      "artists": [
+        {
+          "name": "Led Zeppelin",
+          "jabs": [
+            "You've explained the difference between Zeppelin and Black Sabbath to someone who didn't ask, didn't care, and was actively trying to leave.",
+            "Air-guitaring the 'Stairway' solo alone in your room counts as cardio in your head.",
+            "You think owning 'IV' on vinyl is a substitute for having a single original thought."
+          ]
+        },
+        {
+          "name": "Pink Floyd",
+          "jabs": [
+            "You've told at least three people that you can only truly understand 'Dark Side of the Moon' a certain way, and they all stopped texting back.",
+            "You bought the laser light show ticket and called it 'a spiritual experience' to a coworker who was just trying to microwave lunch.",
+            "Your idea of deep is owning a poster of a prism."
+          ]
+        },
+        {
+          "name": "Queen",
+          "jabs": [
+            "Your entire vocal range is the karaoke version of 'Bohemian Rhapsody' and you still need the screen.",
+            "You think loving Queen is a personality, but you've only heard the eight songs from the movie.",
+            "You do the 'Ay-Oh' call-and-response at concerts where nobody else is doing it."
+          ]
+        },
+        {
+          "name": "Fleetwood Mac",
+          "jabs": [
+            "You discovered 'Dreams' from the guy on a skateboard drinking cranberry juice and act like you were there in '77.",
+            "You romanticize a band that hated each other so you can feel something on your commute.",
+            "'Rumours' is the only context you have for processing a breakup, and it shows."
+          ]
+        },
+        {
+          "name": "The Beatles",
+          "jabs": [
+            "You say 'objectively the greatest band ever' to end arguments you started.",
+            "Your hottest take is that the early stuff is underrated, which is the lukewarmest take in human history.",
+            "You've never met a brunch you couldn't ruin by explaining the White Album track by track."
+          ]
+        },
+        {
+          "name": "The Rolling Stones",
+          "jabs": [
+            "You've got the tongue logo on a tote bag and call that 'edgy' at 41.",
+            "You insist they're 'still got it' about men who've been touring since the moon landing.",
+            "Your rebellion topped out at buying the reissued tee at the airport."
+          ]
+        },
+        {
+          "name": "AC/DC",
+          "jabs": [
+            "Your entire workout playlist is one band who wrote the same riff for fifty years.",
+            "You think wearing the schoolboy cap is a costume and not a cry for help.",
+            "'Thunderstruck' comes on and you become legally unbearable for four minutes."
+          ]
+        },
+        {
+          "name": "The Eagles",
+          "jabs": [
+            "You quote 'you can check out any time you like' like it's philosophy and not a hotel.",
+            "Your dream car is something you can play 'Take It Easy' in while doing 9 under the limit.",
+            "You once told someone The Dude was wrong to hate the Eagles, and you lost that friend forever."
+          ]
+        },
+        {
+          "name": "Bruce Springsteen",
+          "jabs": [
+            "You've never worked a factory job but you tear up about one every time 'The River' plays in your leased SUV.",
+            "You call him 'The Boss' like you two have a working relationship.",
+            "Your entire blue-collar fantasy is funded by a comfortable office salary."
+          ]
+        },
+        {
+          "name": "Jimi Hendrix",
+          "jabs": [
+            "You own the poster, the tee, and zero ability to name a fourth song.",
+            "You call him a 'genius taken too soon' to sound deep while skipping past anything that isn't 'Purple Haze.'",
+            "You think buying a Fender you can't play honors his legacy."
+          ]
+        },
+        {
+          "name": "The Who",
+          "jabs": [
+            "You smashed exactly one thing in your life and it was a Guitar Hero controller.",
+            "You scream 'WHO ARE YOU' at the TV during every crime drama and think it's clever every time.",
+            "Your idea of an anthem is a song older than your parents' marriage."
+          ]
+        },
+        {
+          "name": "Lynyrd Skynyrd",
+          "jabs": [
+            "You yell 'FREEBIRD' at every event including, at this point, funerals.",
+            "Your whole rebel streak is a song you request and never actually listen all the way through.",
+            "You've used 'Sweet Home Alabama' to test if a road trip can become a hostage situation."
+          ]
+        },
+        {
+          "name": "Creedence Clearwater Revival",
+          "jabs": [
+            "Every Vietnam movie taught you these songs and you've adopted them as a personality.",
+            "You think loving 'Fortunate Son' makes you political, but you've never finished the verse.",
+            "Your bayou energy is impressive for someone who's only seen a swamp on a screen."
+          ]
+        },
+        {
+          "name": "The Doors",
+          "jabs": [
+            "You think being into Jim Morrison's poetry is a green flag, and it is the reddest flag we have.",
+            "You've called yourself a 'Lizard King' unironically and somehow still have friends.",
+            "Your entire spiritual journey is one band and a candle."
+          ]
+        },
+        {
+          "name": "Eric Clapton",
+          "jabs": [
+            "You call him 'Slowhand' like you're old enough to have coined it.",
+            "Your guitar opinions all start with 'well, technically' and end with everyone leaving.",
+            "You think appreciating 'Layla' makes up for the personality it gave you."
+          ]
+        },
+        {
+          "name": "Tom Petty",
+          "jabs": [
+            "Your whole vibe is 'won't back down' from arguments you absolutely should back down from.",
+            "You think 'Free Fallin' in the car with the windows down is a substitute for a hobby.",
+            "Every road trip you hijack becomes a 90-minute Petty memorial you didn't announce."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster": "Metal / Hardcore",
+      "genreRoast": "An entire personality built on being loud, yet you still can't tell your dad you're not okay.",
+      "archetype": {
+        "name": "The Functional Doom Goblin",
+        "emoji": "🤘",
+        "verdict": "Dresses for a funeral, schedules it around the gym, and thinks 7/8 time signatures are a substitute for therapy."
+      },
+      "artists": [
+        {
+          "name": "Metallica",
+          "jabs": [
+            "Your edgiest opinion is that the Black Album sold out, which you share exclusively with people who already agree.",
+            "You own four shirts of a band you'd argue hasn't been good since before you were born.",
+            "Discovered them through a video game and have called yourself 'old school' ever since."
+          ]
+        },
+        {
+          "name": "Slipknot",
+          "jabs": [
+            "Peaked emotionally at 14 and built a maggot-themed identity to make sure everyone knew.",
+            "You wear a mask metaphorically and a Slipknot mask literally, and somehow neither hides much.",
+            "Nine guys in jumpsuits screaming, and you still relate hardest to the guy hitting a beer keg."
+          ]
+        },
+        {
+          "name": "Tool",
+          "jabs": [
+            "You don't have a top artist, you have a thesis you bring up unprompted at parties.",
+            "Counted the time signature out loud once and have considered yourself a mathematician since.",
+            "Waited 13 years for an album so you could explain it to people who didn't ask."
+          ]
+        },
+        {
+          "name": "Gojira",
+          "jabs": [
+            "You like a band heavy enough to be metal but eco-conscious enough to mention at brunch.",
+            "Saw them at the Olympics and now treat that as your entire personality and a flex.",
+            "Whale sounds and palm mutes: you've turned a documentary into a music taste."
+          ]
+        },
+        {
+          "name": "Sleep Token",
+          "jabs": [
+            "You found the gateway drug that lets pop girlies cosplay as metalheads and you're insufferable about it.",
+            "It's worship music for people who'd never go to church but will absolutely buy the vinyl variant.",
+            "You discovered them six months ago and now gatekeep them like you funded the masks."
+          ]
+        },
+        {
+          "name": "System of a Down",
+          "jabs": [
+            "Your entire political education is one chorus shouted at maximum volume in a Honda Civic.",
+            "You quote 'Chop Suey' lyrics like scripture and have no idea what a single one means.",
+            "Still waiting for a new album like it's a hostage situation you personally relate to."
+          ]
+        },
+        {
+          "name": "Lamb of God",
+          "jabs": [
+            "You confuse the 'wall of death' with having a personality.",
+            "The kind of fan who reviews mosh pits like a Yelp critic and still gets hurt every time.",
+            "Your gym playlist and your funeral playlist are the same nine songs."
+          ]
+        },
+        {
+          "name": "Knocked Loose",
+          "jabs": [
+            "You think a single dropped-tuned breakdown counts as a complete emotional release.",
+            "Found hardcore through a viral festival clip and now lecture people who've bled at shows.",
+            "Two-stepping in your bedroom mirror is not the same as having been to a real basement gig."
+          ]
+        },
+        {
+          "name": "Megadeth",
+          "jabs": [
+            "Your whole identity is a grudge against a band you'd still pay $200 to see open for.",
+            "You think being technically faster makes you technically right about everything.",
+            "Reads conspiracy comment sections and calls it 'doing the research,' just like your favorite frontman."
+          ]
+        },
+        {
+          "name": "Pantera",
+          "jabs": [
+            "Your truck has a sticker, your bicep has an opinion, and your music taste stopped in 1994.",
+            "You yell 'this is real metal' at anyone who suggests feelings are also allowed.",
+            "Cowboy boots from hell, emotional range from a Texas parking lot."
+          ]
+        },
+        {
+          "name": "Korn",
+          "jabs": [
+            "Still nu-metal in your heart, still confused about why you're sad in your head.",
+            "Bagpipes and trauma: you turned a very specific year of your life into a whole genre.",
+            "You defend Adidas tracksuits as a legitimate fashion statement and a worldview."
+          ]
+        },
+        {
+          "name": "Bring Me The Horizon",
+          "jabs": [
+            "You followed them from screaming to synth-pop and call your inconsistency 'evolving.'",
+            "Half your top tracks are technically just sad EDM with a guitar in the room.",
+            "You're metal when it's cool and emo when you're crying, and you switch hourly."
+          ]
+        },
+        {
+          "name": "Avenged Sevenfold",
+          "jabs": [
+            "Your whole brand is eyeliner, deathbat tattoos, and an unshakable belief that this is sophisticated.",
+            "You call them progressive because they put a piano in one song.",
+            "Peaked in a Guitar Hero menu and never recovered."
+          ]
+        },
+        {
+          "name": "Bad Omens",
+          "jabs": [
+            "You're a Sleep Token fan who needed a backup band when the first one got too popular.",
+            "Aesthetic-core: the music is good but the playlist is mostly about the lighting in your selfies.",
+            "Discovered them on TikTok and now refer to it as your 'underground phase.'"
+          ]
+        }
+      ]
+    },
+    {
+      "cluster": "Electronic / EDM / house",
+      "genreRoast": "You don't have a personality, you have a BPM, and you call going to a warehouse at 2am \"self-care.\"",
+      "archetype": {
+        "name": "The Festival Wristband Hoarder",
+        "emoji": "🎧",
+        "verdict": "Still wearing three faded wristbands as a personality, treats a drop like a religious experience, and genuinely believes the DJ 'saw' them in a crowd of 40,000."
+      },
+      "artists": [
+        {
+          "name": "Daft Punk",
+          "jabs": [
+            "You bring up the 2021 breakup like it was a death in your family.",
+            "Robot helmets did the personality so you wouldn't have to.",
+            "You discovered 'Discovery' at 30 and now you're an electronic music historian."
+          ]
+        },
+        {
+          "name": "Skrillex",
+          "jabs": [
+            "Your hearing filed for divorce in 2012 and you didn't even contest it.",
+            "You peaked emotionally during a dubstep drop and have been chasing that high ever since.",
+            "The only thing louder than your headphones is your insistence that this is 'actually really complex.'"
+          ]
+        },
+        {
+          "name": "Fred again..",
+          "jabs": [
+            "You think recording a voice memo of your friend crying makes you a producer.",
+            "Every song reminds you of a specific night you were definitely too sober to remember.",
+            "You found him three months ago and now you talk like you funded his first laptop."
+          ]
+        },
+        {
+          "name": "ODESZA",
+          "jabs": [
+            "Your entire personality is a drone shot of a mountain you've never hiked.",
+            "You don't have feelings, you have 'builds' and 'releases.'",
+            "This is the music that plays in your head while you stare out a train window pretending you're in a coming-of-age film."
+          ]
+        },
+        {
+          "name": "Calvin Harris",
+          "jabs": [
+            "Your taste peaked at a 2014 pool party and never left the cabana.",
+            "You call this 'a banger' in a tone that suggests you've never read a book.",
+            "The featured vocalist did all the work and you only know his name as 'feat.'"
+          ]
+        },
+        {
+          "name": "deadmau5",
+          "jabs": [
+            "You think owning a mouse helmet and being insufferable on Twitter is a music career, and you'd be right.",
+            "You're the type to interrupt a song to explain why it's 'not really EDM.'",
+            "A 9-minute progressive house track is your idea of a personality flex."
+          ]
+        },
+        {
+          "name": "Flume",
+          "jabs": [
+            "You describe sounds as 'textures' and genuinely think that means something.",
+            "Your music taste is one melted, glitchy puddle and so is your attention span.",
+            "You discovered this in college and have been emotionally stuck in that dorm ever since."
+          ]
+        },
+        {
+          "name": "Boards of Canada",
+          "jabs": [
+            "You think being sad to a nostalgic synth pad is a substitute for going to therapy.",
+            "You've explained 'hauntology' to someone who absolutely did not ask.",
+            "Your top artist sounds like a forgotten public-access channel, and so do you at parties."
+          ]
+        },
+        {
+          "name": "Aphex Twin",
+          "jabs": [
+            "You don't listen to music, you 'experience challenging sound design,' and you make sure everyone knows it.",
+            "You put the scary album cover as your profile picture to scare away people who'd actually talk to you.",
+            "Liking this is the closest you've come to a personality trait, and you wield it like a sword."
+          ]
+        },
+        {
+          "name": "Disclosure",
+          "jabs": [
+            "Your idea of 'going out out' is nodding politely to garage house in a renovated brewery.",
+            "You've been waiting ten years for them to recapture 2013 and so have they.",
+            "You call this 'mature dance music,' which is what people say when they can't stay up past 1am anymore."
+          ]
+        },
+        {
+          "name": "Kaytranada",
+          "jabs": [
+            "You think bobbing your head in a swivel chair counts as dancing.",
+            "Your whole vibe is 'I'm chill,' announced at a volume that proves you are not.",
+            "You put this on to seem effortlessly cool and then check if anyone noticed."
+          ]
+        },
+        {
+          "name": "Bicep",
+          "jabs": [
+            "You cried at a warehouse rave and called it 'finding community.'",
+            "Your taste is a single euphoric breakdown stretched across an entire personality.",
+            "You think analog synths and a fog machine constitute a spiritual practice."
+          ]
+        },
+        {
+          "name": "Four Tet",
+          "jabs": [
+            "You've used the word 'transcendent' to describe a man twiddling knobs for eleven minutes.",
+            "Your ideal Friday is standing very still while a beat slowly evolves, and you call this 'raving.'",
+            "You name-drop him to feel like you're not just another guy at a festival, but you are."
+          ]
+        },
+        {
+          "name": "Justice",
+          "jabs": [
+            "Your whole aesthetic is a glowing cross and a leather jacket you can't afford the dry cleaning for.",
+            "You've been clinging to French electro since 2007 like it owes you money.",
+            "You think distortion is a substitute for substance, and at this point, for you, it is."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster": "R&B / soul / neo-soul",
+      "genreRoast": "An entire genre dedicated to making heartbreak sound expensive — you don't listen to this music, you light a candle, dim the lights, and sob in 4K while telling yourself it's \"self-care.\"",
+      "archetype": {
+        "name": "The Dimly-Lit Texter Who Calls Sadness A Vibe",
+        "emoji": "🕯️",
+        "verdict": "You've mistaken having a situationship for having a personality, and your entire emotional range is amber lighting and unread messages."
+      },
+      "artists": [
+        {
+          "name": "SZA",
+          "jabs": [
+            "You don't have feelings, you have a group chat you screenshot into your Notes app at 2am.",
+            "Every breakup is the worst thing that's ever happened to anyone, and 'CTRL' has been your whole identity for seven years.",
+            "You text 'I'm so unbothered' from a parking lot you've been crying in for forty minutes."
+          ]
+        },
+        {
+          "name": "Frank Ocean",
+          "jabs": [
+            "Two albums in a decade and you treat his silence like he's curing a disease in a lab somewhere.",
+            "You bring up 'Blonde' the way other people bring up a near-death experience.",
+            "You'll wait eight years for a new song but can't text someone back within the hour."
+          ]
+        },
+        {
+          "name": "The Weeknd",
+          "jabs": [
+            "You romanticize being a red flag and call it 'After Hours.'",
+            "Toxic behavior set to synths is still toxic behavior — you just have a better soundtrack for it.",
+            "You think being unavailable is a personality, and the strobe lights are doing a lot of heavy lifting."
+          ]
+        },
+        {
+          "name": "Daniel Caesar",
+          "jabs": [
+            "You play 'Best Part' on a first date like a legally binding promise you have no intention of keeping.",
+            "Soft-boy starter pack: a denim jacket, one plant, and zero follow-through.",
+            "You confuse a falsetto with emotional availability."
+          ]
+        },
+        {
+          "name": "Summer Walker",
+          "jabs": [
+            "You don't process relationships, you narrate them to your friends like a true-crime podcast.",
+            "Every man is the villain, every album is the receipts, and the call is still coming from inside the house.",
+            "You've blocked and unblocked the same person more times than she's released songs about it."
+          ]
+        },
+        {
+          "name": "Brent Faiyaz",
+          "jabs": [
+            "You think gaslighting is fine as long as the production is immaculate.",
+            "He literally tells you he's bad for you and you put it on a playlist called 'healing.'",
+            "Your whole aura is 'I will hurt you, but make it luxurious.'"
+          ]
+        },
+        {
+          "name": "H.E.R.",
+          "jabs": [
+            "You like the IDEA of having taste more than any actual song she's made.",
+            "Five Grammys and you still can't hum one chorus past the first line.",
+            "Your favorite track is whichever one was in the car commercial."
+          ]
+        },
+        {
+          "name": "Steve Lacy",
+          "jabs": [
+            "You discovered him on TikTok and tell everyone you've 'always been a fan.'",
+            "You think recording on an iPhone makes you part of the artistic process somehow.",
+            "'Bad Habit' was your entire summer and all you have to show for it is a thrifted vest."
+          ]
+        },
+        {
+          "name": "Erykah Badu",
+          "jabs": [
+            "You don't drink coffee, you 'practice intention,' and you've never once been on time.",
+            "You burn so much sage your apartment qualifies as a wildfire risk.",
+            "You bring up your chakras before you bring up your last name."
+          ]
+        },
+        {
+          "name": "Solange",
+          "jabs": [
+            "You like her specifically so you can clarify she's 'the better one,' which is the most basic move imaginable.",
+            "Your entire aesthetic is a beige linen jumpsuit and a podcast no one asked you to start.",
+            "You call a four-minute song 'a body of work' and a gallery visit 'a Tuesday.'"
+          ]
+        },
+        {
+          "name": "Jhené Aiko",
+          "jabs": [
+            "You own at least three crystals and have explained 'frequencies' to a stranger at a party.",
+            "Your idea of conflict resolution is putting on a soft song and 'sending love' instead of replying.",
+            "You've got a sound bowl, a journal, and zero resolved problems."
+          ]
+        },
+        {
+          "name": "Giveon",
+          "jabs": [
+            "You fell for the deep voice and now you're emotionally invested in a man who only sings in slow motion.",
+            "Every song is the same heartbreak in a baritone and you keep acting surprised by the ending.",
+            "You think brooding is a love language."
+          ]
+        },
+        {
+          "name": "Lucky Daye",
+          "jabs": [
+            "You picked the artist that lets you feel like you have 'deep cuts' without doing any actual digging.",
+            "You describe his music as 'underrated' to people who simply have other things going on.",
+            "Your personality is being mildly offended that he isn't more famous."
+          ]
+        },
+        {
+          "name": "Snoh Aalegra",
+          "jabs": [
+            "You only play this while staring out of a rain-streaked window you staged for the moment.",
+            "You've decided heartbreak is your aesthetic and she's just the lighting designer.",
+            "You call her 'so slept on' while contributing nothing to her wakefulness."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster": "Country / Americana",
+      "genreRoast": "A genre for people who have never been on a tractor describing the dirt road they grew up on while parking their lifted truck at a suburban Chick-fil-A.",
+      "archetype": {
+        "name": "The Sad Boot Sommelier",
+        "emoji": "🤠",
+        "verdict": "You own zero acres of farmland but somehow your entire personality is a creek, a dog, and a beer you didn't finish."
+      },
+      "artists": [
+        {
+          "name": "Morgan Wallen",
+          "jabs": [
+            "Your whole personality is a mullet you're too scared to actually get.",
+            "You stream him on Spotify and call it 'sticking it to the man' while doing absolutely nothing.",
+            "Tailgate philosopher whose deepest relationship is with a Bud Light and a cracked phone screen."
+          ]
+        },
+        {
+          "name": "Zach Bryan",
+          "jabs": [
+            "You found one guy who whispers about Oklahoma and now you cry in a Carhartt jacket you bought at the mall.",
+            "The 'I'm not like other country fans' starter pack, except you absolutely are.",
+            "You think mumbling over an acoustic guitar is the same as having feelings you've processed."
+          ]
+        },
+        {
+          "name": "Luke Combs",
+          "jabs": [
+            "The musical equivalent of a guy who's a 'really good dude' and that's the entire review.",
+            "You wear a plain t-shirt and a flat-brim hat and call it a 'fit.'",
+            "Beer, ex-girlfriend, beer, hometown, beer — congratulations on the four food groups."
+          ]
+        },
+        {
+          "name": "Kacey Musgraves",
+          "jabs": [
+            "You use her to prove you have 'taste' while still gatekeeping everyone else's country.",
+            "Your entire vibe is a candle, a houseplant, and a divorce you romanticize.",
+            "You told everyone you 'don't really like country' three songs into a country album."
+          ]
+        },
+        {
+          "name": "Chris Stapleton",
+          "jabs": [
+            "The official artist of guys who think growing a beard counts as a hobby.",
+            "You don't love country, you love one (1) gravelly voice and a glass of bourbon you sip too slowly.",
+            "Your most rebellious act is liking a country guy your dad also likes."
+          ]
+        },
+        {
+          "name": "Tyler Childers",
+          "jabs": [
+            "You weaponize the word 'authentic' against anyone whose flannel is too clean.",
+            "Appalachian cosplay from someone whose closest brush with a holler is a hot yoga studio.",
+            "You'll explain why he's 'real country' to people who did not ask and cannot leave."
+          ]
+        },
+        {
+          "name": "Dolly Parton",
+          "jabs": [
+            "A legend, sure — but you're using her as a personality shield so no one calls your taste basic.",
+            "You love Dolly the icon and have streamed exactly 'Jolene' and '9 to 5.'",
+            "Putting her on your profile is the audio version of saying 'I'm fun at parties.'"
+          ]
+        },
+        {
+          "name": "Johnny Cash",
+          "jabs": [
+            "You discovered him through a Hot Topic shirt and a Reznor cover, be honest.",
+            "Wearing all black and calling it 'outlaw' while you've never broken a single rule.",
+            "You think 'Hurt' makes you deep instead of just sad in a parked car."
+          ]
+        },
+        {
+          "name": "Lainey Wilson",
+          "jabs": [
+            "Your aesthetic is a bell-bottom and a brand deal in a trench coat.",
+            "You found her on a TV show and now you're 'into the new wave of country.'",
+            "All hat, all attitude, all algorithm."
+          ]
+        },
+        {
+          "name": "Jason Aldean",
+          "jabs": [
+            "The soundtrack to a guy who confuses a parking lot for the 'small town' he sings about.",
+            "You think a vague threat and a flag is a genre.",
+            "Stadium country for people whose dirt road is actually a cul-de-sac."
+          ]
+        },
+        {
+          "name": "Cody Johnson",
+          "jabs": [
+            "You wear a real cowboy hat to a job that is fully indoors and air-conditioned.",
+            "Your idea of grit is a horse you've seen in exactly one Instagram reel.",
+            "'Traditional' country for someone whose only livestock is a French bulldog."
+          ]
+        },
+        {
+          "name": "Jelly Roll",
+          "jabs": [
+            "You treat one redemption arc as your entire spiritual journey.",
+            "Crying about your demons over a trap beat in a country hat — pick a struggle.",
+            "The musical equivalent of a tattoo that says 'no regrets' spelled wrong."
+          ]
+        },
+        {
+          "name": "Sturgill Simpson",
+          "jabs": [
+            "You only mention him to win arguments about who's a 'real' fan.",
+            "Psychedelic country for the guy who needs everything to be a hidden gem.",
+            "You'd rather he stay obscure so you can keep him as a personality trait."
+          ]
+        },
+        {
+          "name": "Willie Nelson",
+          "jabs": [
+            "You love the lifestyle association way more than the actual catalog.",
+            "Your respect for Willie is real, your knowledge of his discography is two songs deep.",
+            "Braids, a bandana, and the vague sense that you're 'one of the good ones.'"
+          ]
+        },
+        {
+          "name": "Brothers Osborne",
+          "jabs": [
+            "You picked the country act with guitar solos so you can feel slightly rock.",
+            "Background music for a man flipping burgers and calling it 'the smoke life.'",
+            "You only know the one with the big chorus and you've decided that's a personality."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster": "K-pop",
+      "genreRoast": "You don't have a favorite genre, you have a parasocial relationship with a corporation's quarterly earnings report.",
+      "archetype": {
+        "name": "The 3AM Comeback Crier",
+        "emoji": "💧",
+        "verdict": "Owns four versions of the same album, has met none of the members, and considers a music show win a personal achievement on their résumé."
+      },
+      "artists": [
+        {
+          "name": "BTS",
+          "jabs": [
+            "Your entire personality is 'I liked them before they were big,' which is genuinely impossible.",
+            "You've spent more on photocards than on your own healthcare.",
+            "You cried at a Grammy snub for men who do not know you exist."
+          ]
+        },
+        {
+          "name": "BLACKPINK",
+          "jabs": [
+            "You stan four people who collectively release one song every fiscal year and call it a discography.",
+            "Your playlist is 90% solo debuts you're pretending to love equally.",
+            "You've used 'in your area' unironically in a sentence and felt powerful."
+          ]
+        },
+        {
+          "name": "NewJeans",
+          "jabs": [
+            "You discovered them through a TikTok transition and now lecture people about 'Y2K aesthetics' you were a toddler for.",
+            "You think liking the marketing is the same as having taste.",
+            "You called a courtroom dispute 'lore' and refreshed it like a sport."
+          ]
+        },
+        {
+          "name": "Stray Kids",
+          "jabs": [
+            "You scream 'NO LIMIT' in a Honda Civic going 40 in a school zone.",
+            "Your music sounds like a fire alarm and a construction site fell in love, and you call it 'maximalism.'",
+            "You hit number one so often you've made it personality-defining and somehow still boring."
+          ]
+        },
+        {
+          "name": "TWICE",
+          "jabs": [
+            "Your music taste peaked at a chant you learned from a wiggling GIF.",
+            "Every song you love is legally required to be relentlessly upbeat or you panic.",
+            "You've described nine people as 'literally my serotonin' with a straight face."
+          ]
+        },
+        {
+          "name": "SEVENTEEN",
+          "jabs": [
+            "Thirteen members and you still mispronounce four of their names.",
+            "You call them 'self-producing' like you personally signed off on the budget.",
+            "Your fancam count is in the four digits and your real-life friend count is not."
+          ]
+        },
+        {
+          "name": "aespa",
+          "jabs": [
+            "You enthusiastically defend a lore about AI avatars you cannot explain to a single sober adult.",
+            "Your favorite songs sound like a dial-up modem having an emotional breakthrough.",
+            "You unironically use the word 'naevis' in conversation and watch faces fall."
+          ]
+        },
+        {
+          "name": "LE SSERAFIM",
+          "jabs": [
+            "'Fearless' is your slogan and you still texted your manager 'sorry to bother' three times today.",
+            "You confuse a confidence concept with actually having confidence.",
+            "Your gym playlist is five songs about being unbothered, played while you are extremely bothered."
+          ]
+        },
+        {
+          "name": "IVE",
+          "jabs": [
+            "Your whole worldview is 'I am the trend,' typed from your childhood bedroom.",
+            "You mistake a song about loving yourself for having done any of the work.",
+            "You've called elegance a personality and an elevator a runway."
+          ]
+        },
+        {
+          "name": "TXT",
+          "jabs": [
+            "You're still mining 'coming-of-age angst' at an age where you should be filing taxes.",
+            "You stan a 'magic island world' lore and can't find your own car keys.",
+            "Every song you love is about being a confused teenager and so, tragically, are you."
+          ]
+        },
+        {
+          "name": "ITZY",
+          "jabs": [
+            "Your entire identity is a song yelling at you to love yourself, which you have not started doing.",
+            "You've done the 'WANNABE' point choreo in a mirror and considered it cardio.",
+            "'Not shy' is the bio of the shyest person at the function."
+          ]
+        },
+        {
+          "name": "Red Velvet",
+          "jabs": [
+            "You weaponize the words 'concept duality' to avoid admitting you just like the catchy one.",
+            "You call a song that makes no sense 'experimental' and a song that does 'iconic,' covering all bases.",
+            "Your favorite track is legally banned from making emotional sense."
+          ]
+        },
+        {
+          "name": "(G)I-DLE",
+          "jabs": [
+            "You think reposting 'Tomboy' lyrics counts as a feminist awakening.",
+            "'Self-written' is the only fact you know and you deploy it like a weapon in every argument.",
+            "Your queen is whichever member trended last Tuesday."
+          ]
+        },
+        {
+          "name": "EXO",
+          "jabs": [
+            "You're still loyal to a lineup that has changed more times than your phone passcode.",
+            "You explain superpower-based lore to strangers like it's a TED Talk.",
+            "Your golden era was ten years ago and you bring it up at every available opportunity."
+          ]
+        },
+        {
+          "name": "NCT",
+          "jabs": [
+            "You stan a group with an infinite, legally-uncountable number of members and call it a 'system.'",
+            "You've never finished their discography because it is biologically impossible.",
+            "You use the phrase 'unlimited members' like it's a flex and not a cry for help."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster": "Latin / Reggaeton",
+      "genreRoast": "You don't have a personality, you have a perreo, and your entire summer is just one playlist Karol G already monetized.",
+      "archetype": {
+        "name": "The Pre-Game That Never Ends",
+        "emoji": "🍹",
+        "verdict": "You've convinced yourself you have culture, but it's just three chords and a beach you've never visited."
+      },
+      "artists": [
+        {
+          "name": "Bad Bunny",
+          "jabs": [
+            "Listing him as your top artist is the music equivalent of saying your hobby is 'breathing.'",
+            "You think loving Bad Bunny makes you interesting, but so does everyone else on Earth, including your mom.",
+            "You bought 'authenticity' from the single most algorithmically-fed artist on the planet and called it a personality."
+          ]
+        },
+        {
+          "name": "Karol G",
+          "jabs": [
+            "Every breakup you've ever had got the same Bichota glow-up monologue, none of them landed.",
+            "You don't process emotions, you wait for Karol G to process them for you in 3:20.",
+            "Your entire healing journey is one chorus you scream in the car with the windows up."
+          ]
+        },
+        {
+          "name": "Rosalía",
+          "jabs": [
+            "You don't actually listen to her, you 'experience' her, loudly, so people nearby know you have taste.",
+            "You used flamenco as a personality download and now you correct people's pronunciation at parties.",
+            "You call it 'a cinematic art project' so nobody realizes you just like the catchy parts."
+          ]
+        },
+        {
+          "name": "Peso Pluma",
+          "jabs": [
+            "You discovered corridos six months ago and now you're insufferable about 'real music.'",
+            "Your truck doesn't exist, your boots are new, and you've never been to a single ranch.",
+            "You went from EDM to corridos tumbados the second the algorithm told you it was cool."
+          ]
+        },
+        {
+          "name": "Rauw Alejandro",
+          "jabs": [
+            "Your whole vibe is 'I dance better than I actually do,' confirmed by every wedding ever.",
+            "You mistake choreography for charisma and a falsetto for a feeling.",
+            "You're saving these for a music video of your life that absolutely no one is filming."
+          ]
+        },
+        {
+          "name": "J Balvin",
+          "jabs": [
+            "Your top artist peaked in 2018 and you've been coasting on 'Mi Gente' nostalgia ever since.",
+            "You like the colorful aesthetic more than the songs, and honestly the songs know it.",
+            "Naming him 'the GOAT' is how I know you stopped listening to reggaeton five years ago."
+          ]
+        },
+        {
+          "name": "Feid",
+          "jabs": [
+            "You think the green sunglasses are a personality and the mumbling is a vibe.",
+            "Every song sounds identical and that's exactly why you can play it for nine straight hours.",
+            "You call him 'underrated' to feel special about liking the second-most-streamed guy in Medellín."
+          ]
+        },
+        {
+          "name": "Shakira",
+          "jabs": [
+            "You weaponized her breakup album as a personality and now everyone's afraid to date you.",
+            "You only came back for the revenge anthem, you were nowhere to be found during 'Loca.'",
+            "Your hips don't lie, but your claim that you've 'always been a fan' absolutely does."
+          ]
+        },
+        {
+          "name": "Daddy Yankee",
+          "jabs": [
+            "Your top artist retired and you're still gasolina-ing like it's a 2005 quinceañera.",
+            "You think one 'Gasolina' makes you old-school, you've heard exactly four other songs.",
+            "Your reggaeton knowledge ends precisely where the ringtone-era nostalgia begins."
+          ]
+        },
+        {
+          "name": "Quevedo",
+          "jabs": [
+            "You got him from one Bizarrap session and built an entire identity around 38 minutes of fame.",
+            "You're sad, you're Spanish, and you've decided that's a whole genre now.",
+            "Every song is the same melancholy whisper, perfect for staring out of a bus you're not even on."
+          ]
+        },
+        {
+          "name": "Ozuna",
+          "jabs": [
+            "You collect features the way other people collect Pokémon, none of them are rare.",
+            "Your playlist is just the same hook sung in eleven keys and you call it range.",
+            "You've been streaming the same wedding-reception energy since 2017 and refuse to evolve."
+          ]
+        },
+        {
+          "name": "Maluma",
+          "jabs": [
+            "Pretty boy, pretty boy, pretty boy, and not one memorable lyric to show for it.",
+            "You like the abs more than the album and the album fully agrees with you.",
+            "Your top artist is a cologne ad that learned to autotune."
+          ]
+        },
+        {
+          "name": "Anuel AA",
+          "jabs": [
+            "Your top artist is a public group chat argument set to a trap beat.",
+            "You confused 'real hasta la muerte' with a substitute for an actual personality.",
+            "You're loyal to a man whose entire discography is one long Instagram caption."
+          ]
+        },
+        {
+          "name": "Myke Towers",
+          "jabs": [
+            "You picked the 'serious lyricist' of reggaeton, which is like the tallest hobbit.",
+            "Your deep cuts are just the songs the bigger artists were too busy to take.",
+            "You call this 'elevated perreo' to justify a playlist that's 90% gym warmups."
+          ]
+        },
+        {
+          "name": "Tini",
+          "jabs": [
+            "Your pop-reggaeton crossover phase is showing and it's wearing a lot of gloss.",
+            "You're here for the Disney-to-club pipeline and pretending it was always cool.",
+            "Every song is engineered for a TikTok dance you'll attempt once and never post."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster": "Emo / Pop-Punk / Sadboy Rap",
+      "genreRoast": "An entire genre built so you never have to feel a feeling without a distortion pedal and a producer tag doing it for you.",
+      "archetype": {
+        "name": "The Perpetually 16-Year-Old Heart in a Tax-Paying Body",
+        "emoji": "🖤",
+        "verdict": "You're emotionally stuck at the eighth-grade dance and you've decorated the whole apartment around it."
+      },
+      "artists": [
+        {
+          "name": "My Chemical Romance",
+          "jabs": [
+            "Your entire personality is a 2007 mall Hot Topic that somehow got a lease renewal.",
+            "You didn't survive your teenage years, you just kept the soundtrack and aged the body.",
+            "You unironically did a black parade in your head while parallel parking a Honda."
+          ]
+        },
+        {
+          "name": "Paramore",
+          "jabs": [
+            "You've used 'Hayley Williams is a vocal powerhouse' to win an argument you weren't in.",
+            "You call it pop-punk feminism but it's mostly being mad at one specific ex with a guitar.",
+            "Every breakup, you become a one-woman riot in a studio apartment with the lights off."
+          ]
+        },
+        {
+          "name": "Juice WRLD",
+          "jabs": [
+            "You freestyle your trauma in the shower and genuinely think the takes are getting released.",
+            "You've turned 'all the medicine numbs the pain' into a personality and a Notes app draft.",
+            "Your sad isn't deep, it's just auto-tuned and on a loop at 2am."
+          ]
+        },
+        {
+          "name": "Lil Peep",
+          "jabs": [
+            "You confused having an aesthetic with having a coping mechanism.",
+            "You romanticize the misery so hard you'd be disappointed if you actually felt fine.",
+            "Pink hair energy, beige actual life."
+          ]
+        },
+        {
+          "name": "Fall Out Boy",
+          "jabs": [
+            "You can recite a 14-word song title but can't name one of their last six albums.",
+            "Your wittiest texts are just Pete Wentz lyrics with the serial numbers filed off.",
+            "You peaked emotionally during a song about writing me a song, and never left."
+          ]
+        },
+        {
+          "name": "Pierce the Veil",
+          "jabs": [
+            "You think a key change is the same thing as character development.",
+            "You've described a screamo breakdown as 'actually really emotional' to a person who didn't ask.",
+            "Your Spotify Wrapped is just one extended panic attack in drop-D."
+          ]
+        },
+        {
+          "name": "XXXTENTACION",
+          "jabs": [
+            "You call it 'raw and misunderstood' to avoid calling it what it is.",
+            "You built a whole tortured-genius mythology around 39 seconds of phone-recorded guitar.",
+            "Your most-replayed song is 90 seconds long and you still find it deep."
+          ]
+        },
+        {
+          "name": "blink-182",
+          "jabs": [
+            "You're a grown adult whose deepest emotional release is yelling 'WORK SUCKS, I KNOW.'",
+            "Your sense of humor stopped maturing the exact day you heard the first dick joke chorus.",
+            "You call it nostalgia, your bandmates call it not learning a fourth chord in 30 years."
+          ]
+        },
+        {
+          "name": "Mom Jeans",
+          "jabs": [
+            "You found a band whose whole brand is being too sad to do the dishes, and felt seen.",
+            "Twinkly midwest emo: for when regular sadness wasn't quirky enough to post about.",
+            "You discovered them on a 14-follower playlist and have never let anyone forget it."
+          ]
+        },
+        {
+          "name": "Twenty One Pilots",
+          "jabs": [
+            "You think a ukulele over a panic attack counts as a fully developed worldview.",
+            "You're not in a fandom, you're in a coordinated cardio session with face paint.",
+            "Every lyric is a fortune cookie that's afraid of its own thoughts, and you've memorized them all."
+          ]
+        },
+        {
+          "name": "Sleeping with Sirens",
+          "jabs": [
+            "You picked the band specifically so adults would ask if you were okay.",
+            "Your top song hits notes only dogs and your own teenage diary can hear.",
+            "You confuse a high note with an emotional breakthrough roughly daily."
+          ]
+        },
+        {
+          "name": "The Used",
+          "jabs": [
+            "You're still mining one 2004 breakup for content two decades later.",
+            "Your idea of catharsis is screaming along in a car that smells like a Bath and Body Works bomb went off.",
+            "You think being a mess is a genre and you've subscribed to the whole catalog."
+          ]
+        },
+        {
+          "name": "Mayday Parade",
+          "jabs": [
+            "Your entire emotional range is one acoustic song played at a prom you cried at.",
+            "You've used the word 'underrated' about a band that headlined Warped Tour.",
+            "You weaponize sad acoustic covers against anyone who's ever left you on read."
+          ]
+        },
+        {
+          "name": "All Time Low",
+          "jabs": [
+            "You're a 30-something who still treats summer like it owes you a redemption arc.",
+            "Your idea of edgy is a pop song that says a swear in the bridge.",
+            "You call them pop-punk to feel dangerous and pop to feel safe, depending on the room."
+          ]
+        },
+        {
+          "name": "Trippie Redd",
+          "jabs": [
+            "You can't tell if you're sad or just listening to someone gargle melatonin over a beat.",
+            "Your aux privileges are a public health hazard and a mood liability.",
+            "You mistake a wobbly auto-tune for vulnerability on a near-daily basis."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster": "Hyperpop / internet / TikTok pop",
+      "genreRoast": "A genre engineered in a Discord server for people who think having a personality and having a \"for you\" page are the same thing.",
+      "archetype": {
+        "name": "The Chronically Online It-Girl-In-Training",
+        "emoji": "💅",
+        "verdict": "You don't have a music taste, you have a feed, and the algorithm has been carrying you for years."
+      },
+      "artists": [
+        {
+          "name": "100 gecs",
+          "jabs": [
+            "Your aux privileges should require a signed consent form and a noise complaint.",
+            "You call it 'deconstructing the song,' everyone else in the car calls it 'please turn that off.'",
+            "You discovered you had a sense of humor and immediately weaponized it against everyone's eardrums."
+          ]
+        },
+        {
+          "name": "SOPHIE",
+          "jabs": [
+            "You bring her up specifically so people know you liked the niche stuff before it was a TikTok sound.",
+            "You treat 'it's basically sound design' as a substitute for having opinions.",
+            "Your whole personality is being slightly disappointed that the rest of us aren't cool enough to get it."
+          ]
+        },
+        {
+          "name": "Charli XCX",
+          "jabs": [
+            "You declared it a 'brat summer' and then spent it indoors retweeting about it.",
+            "You think wearing lime green and being a little mean counts as a five-year personality plan.",
+            "Every party you DJ ends with three people dancing and everyone else checking their phones."
+          ]
+        },
+        {
+          "name": "PinkPantheress",
+          "jabs": [
+            "Your attention span is exactly two minutes and so is every song you love.",
+            "You romanticize a heartbreak you got from a guy you matched with and never met.",
+            "You call it 'nostalgic' for a decade you were too young to remember."
+          ]
+        },
+        {
+          "name": "Doja Cat",
+          "jabs": [
+            "You stan her for the chaos and then act shocked every single time she's chaotic.",
+            "Your relationship with this artist is 60% music, 40% reading the comments section.",
+            "You'd follow her into any era because committing to a vibe is harder than just reacting to one."
+          ]
+        },
+        {
+          "name": "Chappell Roan",
+          "jabs": [
+            "You found her three weeks ago and now speak about her like a founding member of the fan club.",
+            "Your camp is store-bought and your theater kid era never technically ended.",
+            "You scream 'Pink Pony Club' at brunch like it's a personality and not a brunch."
+          ]
+        },
+        {
+          "name": "Ice Spice",
+          "jabs": [
+            "You memorized eight bars and built an entire identity on top of them.",
+            "Your favorite songs are shorter than the TikToks that made them famous.",
+            "You confuse 'a vibe' with 'a verse' on a regular basis."
+          ]
+        },
+        {
+          "name": "Addison Rae",
+          "jabs": [
+            "You upgraded from following her dances to defending her discography, and it's a journey nobody asked for.",
+            "You insist she's 'actually so underrated' to win an argument no one started.",
+            "Your music taste has a content-creator-to-pipeline arc and you're proud of it."
+          ]
+        },
+        {
+          "name": "Kim Petras",
+          "jabs": [
+            "You treat every song like it's a club anthem from a club you've never actually been to.",
+            "Your idea of an edgy pop deep cut is a song that already went viral twice.",
+            "You're always one hyper-glossy chorus away from calling it 'art.'"
+          ]
+        },
+        {
+          "name": "A. G. Cook",
+          "jabs": [
+            "You name-drop the producer to prove your fandom has a backend.",
+            "You call ear-splitting maximalism 'a movement' so you don't have to admit it gives you a headache too.",
+            "Your music taste is just reading liner notes out loud at people."
+          ]
+        },
+        {
+          "name": "SOPHIE-adjacent crowd, aka Slayyyter",
+          "jabs": [
+            "You like pop so plastic it should come with a recycling symbol.",
+            "You mistake 'shiny and loud' for 'iconic and timeless' constantly.",
+            "Your top song is a glitter bomb with no center, and you wouldn't have it any other way."
+          ]
+        },
+        {
+          "name": "Rina Sawayama",
+          "jabs": [
+            "You use her to prove your pop taste has 'range' and 'themes.'",
+            "You call nu-metal-pop fusion 'so brave' to avoid saying it's a lot.",
+            "Your favorite track changes the second a bigger fan walks into the room."
+          ]
+        },
+        {
+          "name": "Caroline Polachek",
+          "jabs": [
+            "You weaponize the word 'ethereal' against anyone who asks what you're listening to.",
+            "You think hitting a weird vocal run makes a song 'cerebral.'",
+            "Your taste is just fog with a beat and you call it sophistication."
+          ]
+        },
+        {
+          "name": "Dorian Electra",
+          "jabs": [
+            "You picked the most chaotic artist available specifically to be unsearchable as a person.",
+            "You call it 'genderfluid maximalist hyperpop' because 'really loud and confusing' was taken.",
+            "Your aux sets clear a room faster than a fire alarm and you take that as a compliment."
+          ]
+        },
+        {
+          "name": "Sabrina Carpenter",
+          "jabs": [
+            "You arrived via a TikTok sound and now act like a day-one Disney scholar.",
+            "Your edgiest take is a wink-wink pop song you heard in a grocery store.",
+            "You call airtight, focus-grouped pop 'so clever' because the marketing told you to."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster": "Jazz / classical / \"not like other listeners\"",
+      "genreRoast": "You don't have a music taste, you have a personality you bought at the gift shop of a film you didn't finish.",
+      "archetype": {
+        "name": "The Sad Coffeeshop Intellectual",
+        "emoji": "☕",
+        "verdict": "Mistakes owning a record player for having a soul, and a $7 oat-milk cortado for a culture."
+      },
+      "artists": [
+        {
+          "name": "Miles Davis",
+          "jabs": [
+            "You've heard 'Kind of Blue' 400 times and 'Bitches Brew' zero, but you'll still die on the hill that jazz peaked before you were born.",
+            "Your whole personality is owning a vinyl you play once a year so guests can see the sleeve.",
+            "You call it 'background music for thinking,' but you have never once finished a thought."
+          ]
+        },
+        {
+          "name": "John Coltrane",
+          "jabs": [
+            "You put on 'A Love Supreme' to feel spiritual, then check your phone four times in the first movement.",
+            "You don't listen to the saxophone, you listen to the idea of being the kind of person who listens to the saxophone.",
+            "'It's about the notes he DIDN'T play' — and the personality you also didn't develop."
+          ]
+        },
+        {
+          "name": "Bill Evans",
+          "jabs": [
+            "You needed sad piano that wouldn't interrupt you while journaling about how misunderstood you are.",
+            "Your top artist is the sound of a half-finished glass of wine on a windowsill, and so are you.",
+            "You think liking Bill Evans makes you delicate. It makes you furniture with a Spotify account."
+          ]
+        },
+        {
+          "name": "Chet Baker",
+          "jabs": [
+            "You romanticize the tragic-genius thing because it's easier than having a hobby.",
+            "You like him because he's sad, pretty, and never asks anything of you — like every situationship you've called 'complicated.'",
+            "That breathy trumpet isn't melancholy, it's the sound of you sighing loudly so someone asks what's wrong."
+          ]
+        },
+        {
+          "name": "Nina Simone",
+          "jabs": [
+            "You quote 'Feeling Good' on a sunrise gym post and have engaged with exactly none of what she stood for.",
+            "You discovered her through a perfume ad and call it 'rediscovering a legend.'",
+            "You want all the gravitas of her voice and none of the homework that comes with it."
+          ]
+        },
+        {
+          "name": "Norah Jones",
+          "jabs": [
+            "Your edgiest musical opinion is having a candle lit while 'Come Away With Me' plays for the eleventh year running.",
+            "This is the jazz you listen to when you're scared of jazz.",
+            "Your entire vibe is a Sunday morning that's quietly terrified of Sunday night."
+          ]
+        },
+        {
+          "name": "Ludovico Einaudi",
+          "jabs": [
+            "You think eight repeated piano notes is 'minimalism' and not just a man who found the loop pedal.",
+            "Your 'Deep Focus' playlist is the reason you've reorganized your desk 40 times and finished nothing.",
+            "You cried to 'Nuvole Bianche' in an ad for a car you can't afford and called it healing."
+          ]
+        },
+        {
+          "name": "Max Richter",
+          "jabs": [
+            "You fell asleep to 'Sleep' and now mistake unconsciousness for a refined aesthetic.",
+            "You like one chord held for nine minutes because it perfectly matches your decision-making speed.",
+            "Your favorite genre is officially 'sounds expensive in a Scandinavian apartment you don't own.'"
+          ]
+        },
+        {
+          "name": "Ólafur Arnalds",
+          "jabs": [
+            "Your top artist is the audio equivalent of a candle that smells like 'rain' and 'productivity.'",
+            "You don't have seasonal depression, you have a glacier-and-piano playlist and a moody window.",
+            "You think liking soft Icelandic piano makes you deep. It makes you a Pinterest board with ears."
+          ]
+        },
+        {
+          "name": "Hans Zimmer",
+          "jabs": [
+            "You've never been to space but the 'Interstellar' organ has you weeping over a spreadsheet.",
+            "Your idea of 'emotional range' is a single BRAAAM at increasing volume.",
+            "You confuse 'sounds important' with 'is important' and your whole Wrapped is the difference."
+          ]
+        },
+        {
+          "name": "Erik Satie",
+          "jabs": [
+            "You play 'Gymnopédie No. 1' to seem mysterious, and it works on exactly no one but you.",
+            "You think putting on 120-year-old furniture music is a flex and not just a beautifully scored procrastination.",
+            "Your aesthetic is 'sad but make it French' and your actual life is 'tired but make it Tuesday.'"
+          ]
+        },
+        {
+          "name": "Yann Tiersen",
+          "jabs": [
+            "You watched 'Amélie' once at 19 and have been quietly insufferable about whimsy ever since.",
+            "Your personality is a toy piano and a beret you're too cowardly to actually wear.",
+            "You think you're charmingly eccentric. You are a quirky ringtone that wandered off."
+          ]
+        },
+        {
+          "name": "Thelonious Monk",
+          "jabs": [
+            "You name-drop him to win arguments at parties you weren't invited back to.",
+            "You call the 'wrong' notes 'genius' so you never have to admit you can't hear the difference.",
+            "Your love of Monk is 90% wanting to look like you understand Monk."
+          ]
+        },
+        {
+          "name": "Billie Holiday",
+          "jabs": [
+            "You use her pain as ambiance for a bubble bath and call it 'appreciating the classics.'",
+            "You've curated 'old soul' energy from a woman whose catalog you've streamed three songs of.",
+            "You want the heartbreak to sound vintage so it never feels like it's actually yours."
+          ]
+        }
+      ]
+    },
+    {
+      "cluster": "Folk / singer-songwriter / coffeeshop",
+      "genreRoast": "An entire genre engineered so that staring out a rain-streaked window feels like a personality, and owning a houseplant feels like a degree.",
+      "archetype": {
+        "name": "The Sad Beanie Cartographer",
+        "emoji": "🧣",
+        "verdict": "Owns three flannels, zero of which keep you warm, and treats 'feeling things deeply' as a substitute for having plans on a Friday."
+      },
+      "artists": [
+        {
+          "name": "Bon Iver",
+          "jabs": [
+            "You don't listen to music, you 'sit with it,' preferably in a cabin you've never actually been to.",
+            "Half your top songs you've never understood a single lyric of and you call that 'atmospheric.'",
+            "You discovered this during one breakup and have been emotionally squatting in that cabin ever since."
+          ]
+        },
+        {
+          "name": "Hozier",
+          "jabs": [
+            "You think you have a deep relationship with nature because a tall man sang about a bog.",
+            "Your entire personality is 'forest spirit who also pays rent.'",
+            "You've called this music 'biblical' while not having opened a single one of the source documents."
+          ]
+        },
+        {
+          "name": "Noah Kahan",
+          "jabs": [
+            "You found rural New England trauma relatable from a city you moved to on purpose.",
+            "You think leaving your hometown is a hero's journey and not just commuting.",
+            "Every song is therapy you'd rather stream than schedule."
+          ]
+        },
+        {
+          "name": "Sufjan Stevens",
+          "jabs": [
+            "You weaponize a banjo to make people think you've read theology.",
+            "You cry to a 12-minute song about a state you've driven through once.",
+            "Your grief is curated, footnoted, and available on vinyl."
+          ]
+        },
+        {
+          "name": "Lord Huron",
+          "jabs": [
+            "Your whole aesthetic is 'haunted but make it a road trip.'",
+            "You think reverb is a substitute for having gone anywhere.",
+            "You've slow-danced alone in a kitchen to this and called it healing."
+          ]
+        },
+        {
+          "name": "Fleet Foxes",
+          "jabs": [
+            "You harmonize in the shower and genuinely believe a label is missing out.",
+            "Your beard and your worldview are both 'rustic and slightly unwashed.'",
+            "You think four-part harmony excuses never finishing a sentence in conversation."
+          ]
+        },
+        {
+          "name": "The Lumineers",
+          "jabs": [
+            "Your entire emotional range is the word 'HEY' shouted in a stomp-clap.",
+            "You discovered this at a wedding and never emotionally left the open bar.",
+            "You own suspenders you've worn exactly once, to feel something."
+          ]
+        },
+        {
+          "name": "José González",
+          "jabs": [
+            "You put on one fingerpicked cover and call it 'doing inner work.'",
+            "Your music taste exists exclusively in the background of a Sony Bravia commercial.",
+            "You think whispering over a nylon string guitar counts as having opinions."
+          ]
+        },
+        {
+          "name": "Iron & Wine",
+          "jabs": [
+            "You can't tell if a song is over because the man has been whispering since 2004.",
+            "Your idea of a wild night is candlelight and a song quieter than your own breathing.",
+            "You think a beard and a hushed voice make a man 'wise' rather than just hard to hear."
+          ]
+        },
+        {
+          "name": "Gregory Alan Isakov",
+          "jabs": [
+            "You're a farmer in your imagination and a person who's never held a shovel in real life.",
+            "You think 'gentle' is a substitute for a plot.",
+            "Your top artist is a man so soft he could be legally classified as a weighted blanket."
+          ]
+        },
+        {
+          "name": "The Tallest Man on Earth",
+          "jabs": [
+            "You mistook a Swedish man yelling earnestly for the second coming of Dylan.",
+            "You think the warble in his voice is 'raw' and not just slightly out of tune.",
+            "Your one personality trait is owning a guitar capo you don't know how to use."
+          ]
+        },
+        {
+          "name": "Ben Howard",
+          "jabs": [
+            "You've stared meaningfully at the ocean to this music and the ocean did not care.",
+            "Your music taste is just 'wet wetsuit' translated into sound.",
+            "You think melancholy with a tan counts as having range."
+          ]
+        },
+        {
+          "name": "Phoebe Bridgers",
+          "jabs": [
+            "You scream into a void on every track and call it a 'safe space.'",
+            "You own a skeleton onesie and treat dread as a love language.",
+            "You've made 'I'm not okay' into a full aesthetic with merch tiers."
+          ]
+        },
+        {
+          "name": "The Paper Kites",
+          "jabs": [
+            "You fell asleep to this on purpose and called it your favorite album.",
+            "Your top artist makes music for the exact moment a candle burns out.",
+            "You think 'soft' and 'good' are the same word."
+          ]
+        }
+      ]
+    }
+  ],
+  "banks": {
+    "openers": [
+      "Oh, this is going to be fun.",
+      "Let me guess... you also describe your taste as 'a little bit of everything.'",
+      "Okay, deep breath. We can fix this. We can't, but we can pretend.",
+      "I've seen a lot of libraries. This one made me sit down.",
+      "So your phone listens to you and chose violence.",
+      "Buckle up, because your top artists just filed a restraining order against your reputation.",
+      "Let me put my coffee down for this one.",
+      "Ah yes. The soundtrack to a personality still buffering.",
+      "I wasn't going to be mean, and then I scrolled.",
+      "Somewhere, an algorithm is taking full responsibility for this.",
+      "Right, so this is what 'I'm not like other listeners' actually sounds like.",
+      "I opened this expecting nothing. You delivered less.",
+      "Let me guess: every song reminds you of one specific ex.",
+      "Your Wrapped came out and even Spotify was like 'are you sure?'",
+      "Oh, we're really doing this. Okay.",
+      "I've prepared three insults and a moment of silence.",
+      "This is less a music taste and more a cry for help with a beat.",
+      "Let me guess... you found these all 'before they got big.'",
+      "I read your top five and aged four years.",
+      "Settle in. This isn't a roast, it's an intervention with rhythm.",
+      "Well. Someone gave you aux and you took it personally.",
+      "Your liked songs just unionized to demand hazard pay.",
+      "Let me guess: you have one playlist and it's called 'vibes.'",
+      "I asked your speakers how they were doing. They didn't answer.",
+      "Hold on, I need to check if this is a personality or a placeholder."
+    ],
+    "closers": [
+      "In conclusion: skip every third song and you might develop a personality.",
+      "Frame this playlist. Hang it next to your other unfinished projects.",
+      "The algorithm didn't fail you. You trained it. This is a self-portrait.",
+      "Your headphones deserve workers' comp.",
+      "Somewhere a shuffle button is begging for mercy.",
+      "Don't worry, your taste isn't bad. It's just legally required to come with a warning label.",
+      "You don't have a music library, you have a hostage situation.",
+      "This isn't a phase. A phase ends.",
+      "Even your 'Discover Weekly' gave up and started recommending silence.",
+      "Mute yourself. As a treat.",
+      "The good news: there's nowhere to go but up. The bad news: you've been here for years.",
+      "Your aux privileges are hereby revoked indefinitely.",
+      "Put this playlist in a time capsule so future generations know what NOT to do.",
+      "I'd say 'do better,' but I've seen your evidence and I no longer have hope.",
+      "Your taste called. It wants to be left on read.",
+      "This concludes the autopsy. Cause of death: that one song on repeat.",
+      "May your earbuds find a kinder owner in the next life.",
+      "You've successfully made shuffle feel like a punishment.",
+      "The party's over and somehow it's your fault.",
+      "Delete this, change your name, start fresh in a new country.",
+      "I'm not mad. I'm just disappointed in a way the algorithm can quantify.",
+      "Your top song is now legally classified as a personality disorder.",
+      "Go outside. The birds have better playlists.",
+      "Case closed. The jury heard your top five and adjourned permanently.",
+      "And that, your honor, is how I rest my case against your aux cord."
+    ],
+    "diagnoses": [
+      "Algorithmically Hopeless",
+      "Terminally Online",
+      "Beige Personified",
+      "Aux Cord Banned",
+      "Chronically Nostalgic",
+      "Vibes-Only Operator",
+      "Sad In HD",
+      "Gym Bro Acoustics",
+      "Main Character Syndrome",
+      "Recommended For You",
+      "Coffee Shop Hostage",
+      "Festival Lanyard Energy",
+      "One Playlist Wonder",
+      "Emotionally Unavailable Bass",
+      "Skip-Button Allergic",
+      "Background Noise Connoisseur",
+      "Spotify Did This",
+      "Perpetually Buffering",
+      "Heartbreak On Loop",
+      "Discount Indie Royalty",
+      "Playlist Of Defeat",
+      "Dad Rock Dependent",
+      "Throwback Trapped",
+      "Soft Launch Of Nothing",
+      "Elevator Ascending Nowhere",
+      "Karaoke Villain",
+      "Suspiciously Wholesome",
+      "Three Songs On Repeat",
+      "Vibe Check Failed",
+      "Try-Hard Eclectic"
+    ],
+    "scoreQuips": [
+      {
+        "min": 0,
+        "max": 12,
+        "quip": "This isn't taste, it's a smoke detector chirping. We'll alert the proper authorities."
+      },
+      {
+        "min": 13,
+        "max": 25,
+        "quip": "Rock bottom called and even it asked you to keep it down."
+      },
+      {
+        "min": 26,
+        "max": 38,
+        "quip": "There's a flicker of hope here, buried under everything you actually listen to."
+      },
+      {
+        "min": 39,
+        "max": 50,
+        "quip": "Aggressively fine. The musical equivalent of plain toast you forgot to butter."
+      },
+      {
+        "min": 51,
+        "max": 62,
+        "quip": "Not bad! And by that I mean technically it could be worse, which it usually is."
+      },
+      {
+        "min": 63,
+        "max": 74,
+        "quip": "Solid taste. You're the person at the party who's almost cool. Almost."
+      },
+      {
+        "min": 75,
+        "max": 86,
+        "quip": "Genuinely good. Annoyingly, you probably mention it unprompted at dinner."
+      },
+      {
+        "min": 87,
+        "max": 95,
+        "quip": "Excellent taste, which you clearly know, which is its own small tragedy."
+      },
+      {
+        "min": 96,
+        "max": 100,
+        "quip": "Impeccable. Flawless. Suspicious. Nobody's taste is this good without therapy and free time."
+      }
+    ]
+  }
+}
