@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { RoastExperience } from "@/components/RoastExperience";
 import { roast, parseArtists } from "@/lib/roast-engine";
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://roast-spotify.vercel.app";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://roast-spotify-eta.vercel.app";
 
 type SearchParams = Promise<{ a?: string }>;
 

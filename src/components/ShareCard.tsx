@@ -150,7 +150,7 @@ export const ShareCard = forwardRef<HTMLDivElement, { result: RoastResult }>(
             letterSpacing: "0.18em",
           }}
         >
-          <span>roast-spotify.vercel.app</span>
+          <span>roast-spotify-eta.vercel.app</span>
           <span style={{ color: "#ff8a3d" }}>get cooked →</span>
         </div>
       </div>

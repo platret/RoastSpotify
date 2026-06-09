@@ -7,7 +7,7 @@
 A brutally funny verdict on your music taste in seconds — a taste score, a savage one-liner for
 every artist, a listener archetype, and a share card built to ruin group chats.
 
-[**▶ Live demo**](https://roast-spotify.vercel.app) · [Report a bug](https://github.com/platret/RoastSpotify/issues) · [Request a roast](https://github.com/platret/RoastSpotify/issues)
+[**▶ Live demo**](https://roast-spotify-eta.vercel.app) · [Report a bug](https://github.com/platret/RoastSpotify/issues) · [Request a roast](https://github.com/platret/RoastSpotify/issues)
 
 <br/>
 

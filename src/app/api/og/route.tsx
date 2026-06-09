@@ -94,7 +94,7 @@ export async function GET(req: Request) {
 
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", fontSize: 26, color: "#8c8798", letterSpacing: "0.14em", textTransform: "uppercase" }}>
           <span style={{ display: "flex" }}>Get absolutely cooked.</span>
-          <span style={{ display: "flex", color: "#ff8a3d" }}>roast-spotify.vercel.app</span>
+          <span style={{ display: "flex", color: "#ff8a3d" }}>roast-spotify-eta.vercel.app</span>
         </div>
       </div>
     ),
