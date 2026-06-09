@@ -1,0 +1,255 @@
+@import "tailwindcss";
+
+/* ----------------------------------------------------------------------------
+   RoastSpotify — "Wrapped, but it hates you"
+   Ink-black base · molten fire · toxic lime · cream verdicts · film grain
+---------------------------------------------------------------------------- */
+
+@theme inline {
+  --color-ink: #0a0a0f;
+  --color-ink-2: #101019;
+  --color-ink-3: #17141f;
+  --color-paper: #f4ecdd;
+  --color-paper-dim: #d9cdb8;
+  --color-fire: #ff4d1c;
+  --color-ember: #ff8a3d;
+  --color-amber: #ffb020;
+  --color-blood: #e11d2a;
+  --color-toxic: #c8ff4d;
+  --color-toxic-dim: #93b53a;
+  --color-ash: #8c8798;
+  --color-smoke: #4a4555;
+
+  --font-display: var(--font-bricolage), "Arial Narrow", sans-serif;
+  --font-serif: var(--font-instrument), Georgia, serif;
+  --font-mono: var(--font-mono-space), "SF Mono", monospace;
+
+  --shadow-fire: 0 0 0 1px rgba(255, 77, 28, 0.4), 0 18px 60px -12px rgba(255, 77, 28, 0.45);
+}
+
+:root {
+  color-scheme: dark;
+  --grain-opacity: 0.05;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+  font-family: var(--font-serif);
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+  background-image:
+    radial-gradient(60% 50% at 50% -10%, rgba(255, 77, 28, 0.22), transparent 70%),
+    radial-gradient(40% 40% at 85% 8%, rgba(255, 176, 32, 0.12), transparent 70%),
+    radial-gradient(45% 45% at 10% 18%, rgba(200, 255, 77, 0.07), transparent 70%);
+}
+
+::selection {
+  background: var(--color-fire);
+  color: #fff;
+}
+
+/* --- Film grain overlay ------------------------------------------------- */
+.grain {
+  position: fixed;
+  inset: -50%;
+  z-index: 60;
+  pointer-events: none;
+  opacity: var(--grain-opacity);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+  animation: grain-shift 7s steps(8) infinite;
+  mix-blend-mode: overlay;
+}
+
+@keyframes grain-shift {
+  0% { transform: translate(0, 0); }
+  10% { transform: translate(-4%, -6%); }
+  30% { transform: translate(6%, 3%); }
+  50% { transform: translate(-3%, 7%); }
+  70% { transform: translate(5%, -4%); }
+  90% { transform: translate(-6%, 2%); }
+  100% { transform: translate(0, 0); }
+}
+
+/* --- Type --------------------------------------------------------------- */
+.font-display { font-family: var(--font-display); }
+.font-serif { font-family: var(--font-serif); }
+.font-mono { font-family: var(--font-mono); }
+
+.display-xl {
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 0.82;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+}
+
+.kicker {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.32em;
+  font-size: 0.72rem;
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1.5px var(--color-paper);
+  color: transparent;
+}
+
+.text-stroke-fire {
+  -webkit-text-stroke: 2px var(--color-fire);
+  color: transparent;
+}
+
+/* --- Effects ------------------------------------------------------------ */
+.glow-fire { text-shadow: 0 0 28px rgba(255, 77, 28, 0.55); }
+.glow-toxic { text-shadow: 0 0 24px rgba(200, 255, 77, 0.5); }
+
+.fire-gradient {
+  background: linear-gradient(180deg, #ffd27a 0%, var(--color-amber) 18%, var(--color-fire) 58%, var(--color-blood) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hairline { border: 1px solid rgba(244, 236, 221, 0.14); }
+.hairline-fire { border: 1px solid rgba(255, 77, 28, 0.35); }
+
+.noise-card {
+  position: relative;
+  background:
+    linear-gradient(145deg, rgba(23, 20, 31, 0.92), rgba(10, 10, 15, 0.95));
+  border: 1px solid rgba(244, 236, 221, 0.1);
+  backdrop-filter: blur(6px);
+}
+
+.paper-card {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+/* --- Stamp -------------------------------------------------------------- */
+.stamp {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border: 3px solid currentColor;
+  border-radius: 6px;
+  padding: 0.15em 0.45em;
+  display: inline-block;
+  box-shadow: inset 0 0 0 1px currentColor;
+}
+
+/* --- Marquee ------------------------------------------------------------ */
+.marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 34s linear infinite;
+}
+.marquee--rev { animation-direction: reverse; }
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* --- Buttons ------------------------------------------------------------ */
+.btn-fire {
+  position: relative;
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  background: linear-gradient(180deg, var(--color-ember), var(--color-fire));
+  color: #fff;
+  border: none;
+  box-shadow: 0 10px 30px -8px rgba(255, 77, 28, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  transition: transform 0.14s cubic-bezier(0.2, 0.9, 0.3, 1.3), box-shadow 0.2s, filter 0.2s;
+}
+.btn-fire:hover { transform: translateY(-2px) scale(1.015); filter: brightness(1.06); box-shadow: 0 16px 40px -8px rgba(255, 77, 28, 0.85); }
+.btn-fire:active { transform: translateY(1px) scale(0.99); }
+.btn-fire:disabled { opacity: 0.5; cursor: not-allowed; filter: grayscale(0.4); }
+
+.btn-ghost {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.72rem;
+  border: 1px solid rgba(244, 236, 221, 0.22);
+  color: var(--color-paper);
+  background: transparent;
+  transition: border-color 0.2s, color 0.2s, background 0.2s, transform 0.12s;
+}
+.btn-ghost:hover { border-color: var(--color-toxic); color: var(--color-toxic); transform: translateY(-1px); }
+
+/* --- Score meter -------------------------------------------------------- */
+.meter-track {
+  background: repeating-linear-gradient(90deg, rgba(244,236,221,0.08) 0 2px, transparent 2px 8px);
+}
+
+/* --- Animations --------------------------------------------------------- */
+@keyframes flicker {
+  0%, 100% { opacity: 1; }
+  41% { opacity: 1; }
+  42% { opacity: 0.55; }
+  43% { opacity: 1; }
+  45% { opacity: 0.7; }
+  46% { opacity: 1; }
+}
+.flicker { animation: flicker 5.5s linear infinite; }
+
+@keyframes float-up {
+  0% { transform: translateY(0) scale(1); opacity: 0; }
+  10% { opacity: 0.9; }
+  100% { transform: translateY(-120px) scale(0.3); opacity: 0; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+.shimmer {
+  background: linear-gradient(100deg, transparent 20%, rgba(255,176,32,0.35) 50%, transparent 80%);
+  background-size: 200% 100%;
+  animation: shimmer 2.2s linear infinite;
+}
+
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(255,77,28,0.5); }
+  70% { box-shadow: 0 0 0 18px rgba(255,77,28,0); }
+  100% { box-shadow: 0 0 0 0 rgba(255,77,28,0); }
+}
+.pulse-ring { animation: pulse-ring 2s infinite; }
+
+/* --- Scrollbar ---------------------------------------------------------- */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--color-ink); }
+::-webkit-scrollbar-thumb { background: var(--color-smoke); border-radius: 99px; border: 2px solid var(--color-ink); }
+::-webkit-scrollbar-thumb:hover { background: var(--color-fire); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .grain { animation: none; }
+}
