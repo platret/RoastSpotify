@@ -13,12 +13,9 @@ function stampFor(name: string, i: number) {
 }
 
 function useCountUp(target: number, ms = 1100, enabled = true) {
-  const [n, setN] = useState(enabled ? 0 : target);
+  const [n, setN] = useState(0);
   useEffect(() => {
-    if (!enabled) {
-      setN(target);
-      return;
-    }
+    if (!enabled) return;
     let raf = 0;
     let start = 0;
     const step = (t: number) => {
@@ -31,7 +28,7 @@ function useCountUp(target: number, ms = 1100, enabled = true) {
     raf = requestAnimationFrame(step);
     return () => cancelAnimationFrame(raf);
   }, [target, ms, enabled]);
-  return n;
+  return enabled ? n : target;
 }
 
 const container = {
