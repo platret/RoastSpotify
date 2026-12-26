@@ -66,6 +66,8 @@ export default async function Page({ searchParams }: { searchParams: SearchParam
 
       {/* Nav */}
       <nav className="mx-auto flex max-w-5xl items-center justify-between px-5 py-6">
+        {/* A full page load on purpose: a client-side Link would keep the current roast on screen. */}
+        {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
         <a href="/" className="flex items-center gap-2 font-display text-xl font-extrabold tracking-tight">
           <span className="text-2xl">🔥</span>
           <span>

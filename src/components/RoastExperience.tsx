@@ -65,7 +65,9 @@ export function RoastExperience({ initialArtists = "" }: { initialArtists?: stri
 
   // Auto-roast when arriving via a shared ?a= link.
   useEffect(() => {
-    if (initialArtists && parseArtists(initialArtists).length > 0) run(initialArtists);
+    if (!initialArtists || parseArtists(initialArtists).length === 0) return;
+    const frame = requestAnimationFrame(() => run(initialArtists));
+    return () => cancelAnimationFrame(frame);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
